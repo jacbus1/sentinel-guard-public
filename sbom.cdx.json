@@ -1,0 +1,445 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:6e11e2dd-c64e-44f6-9654-ccc79d78c7bd",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-16T22:33:36.559Z",
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "tools": [
+      {
+        "vendor": "npm",
+        "name": "cli",
+        "version": "11.19.0"
+      }
+    ],
+    "component": {
+      "bom-ref": "sentinel-guard@0.6.0",
+      "type": "library",
+      "name": "sentinel-guard",
+      "version": "0.6.0",
+      "scope": "required",
+      "description": "Defensive security for your localhost, websites, code and AI agents. One gateway, three modules, one command to combine them.",
+      "purl": "pkg:npm/sentinel-guard@0.6.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:private",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "@types/node@22.20.8",
+      "type": "library",
+      "name": "@types/node",
+      "version": "22.20.8",
+      "scope": "required",
+      "description": "TypeScript definitions for node",
+      "purl": "pkg:npm/%40types/node@22.20.8",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/node/-/node-22.20.8.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/node"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1c86eeda31a3b723d0a6d4e607f0ffaed197c1dcf9651c50f4090c2424ffb7b8cd360ffef755fea4e04657dfcf0b542defc417ae7a6d51f92cb280d0c9682c00"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@types/nodemailer@8.0.2",
+      "type": "library",
+      "name": "@types/nodemailer",
+      "version": "8.0.2",
+      "scope": "required",
+      "description": "TypeScript definitions for nodemailer",
+      "purl": "pkg:npm/%40types/nodemailer@8.0.2",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/nodemailer/-/nodemailer-8.0.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/nodemailer"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "73b339a31f29d2710e7db27613d41c9adf3f402bbf573b22021cc18996ef932d8f84a6431e9281dec40704ce4c11936409f04e692e92f7ffc018f453341ec868"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "nodemailer@10.6.7",
+      "type": "library",
+      "name": "nodemailer",
+      "version": "10.6.7",
+      "scope": "required",
+      "author": "Andris Reinman",
+      "description": "Easy as cake e-mail sending from your Node.js applications",
+      "purl": "pkg:npm/nodemailer@10.6.7",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/nodemailer/-/nodemailer-10.6.7.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/nodemailer/nodemailer.git"
+        },
+        {
+          "type": "website",
+          "url": "https://nodemailer.com/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/nodemailer/nodemailer/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a0cdea0941de39d583ed8f3c23299e23fce5df775b839f3984a978f5ed629c685be59f5f48e19276b5d74c291bc3adfcf6de838707f7ebd9f2175cf6b469ef2d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT-0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "typescript@5.9.3",
+      "type": "library",
+      "name": "typescript",
+      "version": "5.9.3",
+      "scope": "required",
+      "author": "Microsoft Corp.",
+      "description": "TypeScript is a language for application scale JavaScript development",
+      "purl": "pkg:npm/typescript@5.9.3",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/microsoft/TypeScript.git"
+        },
+        {
+          "type": "website",
+          "url": "https://www.typescriptlang.org/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/microsoft/TypeScript/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8e5d6f6733c38a72ebf5e52ddc9feded5e8580d130f508ef04f772b33f4a7d00c3e357d0ac2d98e2f290762694a454f86d795bd511e12e9a7cc2d9ba3394e04b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "undici-types@6.21.0",
+      "type": "library",
+      "name": "undici-types",
+      "version": "6.21.0",
+      "scope": "required",
+      "description": "A stand-alone types package for Undici",
+      "purl": "pkg:npm/undici-types@6.21.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/nodejs/undici.git"
+        },
+        {
+          "type": "website",
+          "url": "https://undici.nodejs.org"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/nodejs/undici/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8b00d9aa0d10006ae0f516afe47e27d0ceb87379a4479f5c27ac10a7eec2e2723482c984c5a79d6982cd3b8e1e4f802d041c236d38863cc96dd8c7744fd1fd25"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "yaml@2.9.1",
+      "type": "library",
+      "name": "yaml",
+      "version": "2.9.1",
+      "scope": "required",
+      "author": "Eemeli Aro <eemeli@gmail.com>",
+      "description": "JavaScript parser and stringifier for YAML",
+      "purl": "pkg:npm/yaml@2.9.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/yaml/-/yaml-2.9.1.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://eemeli.org/yaml/"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dcdc4df3eefc39dcdb4fb0bf5a31acc9f3c0b4968ddc5343b16c6fed8ee6703b13fe83a6816f01a72410145067bd91378fd63649dcf550b14b7b32fb11bdb217"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@sentinel-guard/agent-guard@0.6.0",
+      "type": "library",
+      "name": "agent-guard",
+      "version": "0.6.0",
+      "scope": "required",
+      "description": "Guards AI agents and harnesses: Claude Code and Cursor hooks, an MCP proxy, SDK middleware, prompt-injection and PII checks, external classifiers (Prompt Guard 2, PIGuard, Presidio, LlamaFirewall), OPA and Cedar policies, and OpenTelemetry GenAI traces for Langfuse or Phoenix.",
+      "purl": "pkg:npm/%40sentinel-guard/agent-guard@0.6.0",
+      "properties": [],
+      "externalReferences": [],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@sentinel-guard/code-scan@0.6.0",
+      "type": "library",
+      "name": "code-scan",
+      "version": "0.6.0",
+      "scope": "required",
+      "description": "Scans every piece of new code: secrets, risky code patterns and vulnerable dependencies, on agent file writes, on commit, on pull request and on a schedule. Uses Gitleaks, Semgrep, OSV-Scanner and Trivy too when they are installed.",
+      "purl": "pkg:npm/%40sentinel-guard/code-scan@0.6.0",
+      "properties": [],
+      "externalReferences": [],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@sentinel-guard/core@0.6.0",
+      "type": "library",
+      "name": "core",
+      "version": "0.6.0",
+      "scope": "required",
+      "description": "Sentinel core: Decision API, policy engine, hash-chained audit log, kill switch, notifier and CLI.",
+      "purl": "pkg:npm/%40sentinel-guard/core@0.6.0",
+      "properties": [],
+      "externalReferences": [],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@sentinel-guard/host-guard@0.6.0",
+      "type": "library",
+      "name": "host-guard",
+      "version": "0.6.0",
+      "scope": "required",
+      "description": "Localhost-first protection for hosts and websites: open ports, unprotected local services, exposed Docker ports and .env files, website checks, log-based attack detection, IP blocking with expiry and file integrity monitoring.",
+      "purl": "pkg:npm/%40sentinel-guard/host-guard@0.6.0",
+      "properties": [],
+      "externalReferences": [],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "sentinel-guard@0.6.0",
+      "dependsOn": [
+        "@sentinel-guard/agent-guard@0.6.0",
+        "@sentinel-guard/code-scan@0.6.0",
+        "@sentinel-guard/core@0.6.0",
+        "@sentinel-guard/host-guard@0.6.0"
+      ]
+    },
+    {
+      "ref": "@types/node@22.20.8",
+      "dependsOn": [
+        "undici-types@6.21.0"
+      ]
+    },
+    {
+      "ref": "@types/nodemailer@8.0.2",
+      "dependsOn": [
+        "@types/node@22.20.8"
+      ]
+    },
+    {
+      "ref": "nodemailer@10.6.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "typescript@5.9.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "undici-types@6.21.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "yaml@2.9.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "@sentinel-guard/agent-guard@0.6.0",
+      "dependsOn": [
+        "@sentinel-guard/core@0.6.0",
+        "@types/node@22.20.8",
+        "typescript@5.9.3"
+      ]
+    },
+    {
+      "ref": "@sentinel-guard/code-scan@0.6.0",
+      "dependsOn": [
+        "@sentinel-guard/core@0.6.0",
+        "@types/node@22.20.8",
+        "typescript@5.9.3"
+      ]
+    },
+    {
+      "ref": "@sentinel-guard/core@0.6.0",
+      "dependsOn": [
+        "nodemailer@10.6.7",
+        "yaml@2.9.1",
+        "@types/node@22.20.8",
+        "@types/nodemailer@8.0.2",
+        "typescript@5.9.3"
+      ]
+    },
+    {
+      "ref": "@sentinel-guard/host-guard@0.6.0",
+      "dependsOn": [
+        "@sentinel-guard/core@0.6.0",
+        "@types/node@22.20.8",
+        "typescript@5.9.3"
+      ]
+    }
+  ]
+}

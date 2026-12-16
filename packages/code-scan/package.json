@@ -1,0 +1,26 @@
+{
+  "name": "@sentinel-guard/code-scan",
+  "version": "0.6.0",
+  "description": "Scans every piece of new code: secrets, risky code patterns and vulnerable dependencies, on agent file writes, on commit, on pull request and on a schedule. Uses Gitleaks, Semgrep, OSV-Scanner and Trivy too when they are installed.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "files": [
+    "dist/src"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@sentinel-guard/core": "0.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.0"
+  }
+}

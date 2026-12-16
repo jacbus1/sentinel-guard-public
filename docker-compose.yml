@@ -1,0 +1,26 @@
+# One-command setup with Docker (any OS with Docker Desktop or Docker Engine):
+#
+#   mkdir -p sentinel
+#   docker compose run --rm sentinel init --all --dir /data   # or --host-guard / --code-scan / --agent-guard
+#   docker compose up -d
+#
+# Config, policy, .env and the audit log live in ./sentinel on your machine.
+# The API is published on 127.0.0.1 only, so nothing outside this computer can reach it.
+services:
+  sentinel:
+    build: .
+    image: sentinel-guard:local
+    user: "${SENTINEL_UID:-1000}:${SENTINEL_GID:-1000}"
+    command: ["start", "--host", "0.0.0.0"]
+    volumes:
+      - ./sentinel:/data
+    ports:
+      - "127.0.0.1:8787:8787"
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

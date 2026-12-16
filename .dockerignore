@@ -1,0 +1,17 @@
+**
+!package.json
+!package-lock.json
+!tsconfig.base.json
+!LICENSE
+!NOTICE
+!THIRD_PARTY_NOTICES.md
+!packages/
+!packages/*/
+!packages/*/package.json
+!packages/*/tsconfig.json
+!packages/*/src/
+!packages/*/src/**/*.ts
+!packages/*/test/
+!packages/*/test/**/*.ts
+!scripts/
+!scripts/run-tests.mjs

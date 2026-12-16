@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+sentinel-data/
+*.log
+.DS_Store
+coverage/
+/sentinel/
+*.sarif
+*.pem
+*.key
+*.jsonl

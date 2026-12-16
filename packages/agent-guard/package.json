@@ -1,0 +1,22 @@
+{
+  "name": "@sentinel-guard/agent-guard",
+  "version": "0.6.0",
+  "description": "Guards AI agents and harnesses: Claude Code and Cursor hooks, an MCP proxy, SDK middleware, prompt-injection and PII checks, external classifiers (Prompt Guard 2, PIGuard, Presidio, LlamaFirewall), OPA and Cedar policies, and OpenTelemetry GenAI traces for Langfuse or Phoenix.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "files": ["dist/src"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@sentinel-guard/core": "0.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.9.0"
+  }
+}

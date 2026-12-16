@@ -1,0 +1,6 @@
+Sentinel Guard
+Public source edition, 2026-12-16
+Distributed under the Apache License, Version 2.0.
+This edition changes gateway defaults, event retention, outbound requests,
+subprocess handling, release packaging and tests.
+For attribution and separate dependency terms see THIRD_PARTY_NOTICES.md.

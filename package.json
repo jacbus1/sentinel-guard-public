@@ -1,0 +1,22 @@
+{
+  "name": "sentinel-guard",
+  "private": true,
+  "version": "0.6.0",
+  "description": "Defensive security for your localhost, websites, code and AI agents. One gateway, three modules, one command to combine them.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "npm run build -w @sentinel-guard/core && npm run build -w @sentinel-guard/host-guard && npm run build -w @sentinel-guard/code-scan && npm run build -w @sentinel-guard/agent-guard",
+    "typecheck": "npm run build -w @sentinel-guard/core && npm run typecheck -w @sentinel-guard/host-guard && npm run typecheck -w @sentinel-guard/code-scan && npm run typecheck -w @sentinel-guard/agent-guard && npm run typecheck -w @sentinel-guard/core",
+    "test": "npm run build && node scripts/run-tests.mjs",
+    "sentinel": "node packages/core/dist/src/bin.js",
+    "setup": "npm run build && node packages/core/dist/src/bin.js init --dir sentinel",
+    "start": "node packages/core/dist/src/bin.js start"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@sentinel-guard/core",
+  "version": "0.6.0",
+  "description": "Sentinel core: Decision API, policy engine, hash-chained audit log, kill switch, notifier and CLI.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "bin": {
+    "sentinel": "dist/src/bin.js"
+  },
+  "files": [
+    "dist/src",
+    "templates"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.7",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/nodemailer": "^8.0.2",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,63 @@
+name: Sentinel Code Scan
+description: Scan new code for secrets, risky patterns, vulnerable dependencies and unsafe model files. On pull requests only the added lines are judged.
+author: sentinel-guard
+branding:
+  icon: shield
+  color: orange
+inputs:
+  path:
+    description: Folder to scan, relative to the workspace.
+    default: "."
+  fail-on:
+    description: Lowest severity that fails the check (critical, high, medium, low).
+    default: high
+  sarif-file:
+    description: Where to write SARIF for GitHub code scanning. Empty to skip.
+    default: sentinel.sarif
+  full-scan:
+    description: Scan the whole folder even on pull requests.
+    default: "false"
+  sbom-file:
+    description: Write a CycloneDX SBOM here (full scans only). Empty to skip.
+    default: ""
+outputs:
+  sarif-file:
+    description: Path of the SARIF file, if one was written.
+    value: ${{ steps.scan.outputs.sarif }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+      with:
+        node-version: 22
+        package-manager-cache: false
+    - name: Build Sentinel
+      shell: bash
+      working-directory: ${{ github.action_path }}
+      run: npm ci --no-audit --no-fund --ignore-scripts && npm run build
+    - name: Scan
+      id: scan
+      shell: bash
+      env:
+        SENTINEL_BIN: ${{ github.action_path }}/packages/core/dist/src/bin.js
+        IN_PATH: ${{ inputs.path }}
+        IN_FAIL_ON: ${{ inputs.fail-on }}
+        IN_SARIF: ${{ inputs.sarif-file }}
+        IN_FULL: ${{ inputs.full-scan }}
+        IN_SBOM: ${{ inputs.sbom-file }}
+        BASE_SHA: ${{ github.event.pull_request.base.sha }}
+      run: |
+        for target in "$IN_PATH" "$IN_SARIF" "$IN_SBOM"; do
+          [[ -z "$target" ]] && continue
+          [[ "$target" != *$'\n'* && "$target" != *$'\r'* && "$target" != /* && "$target" != -* && "/$target/" != */../* ]] || exit 2
+        done
+        args=(code scan "$IN_PATH" --offline --no-tools --fail-on "$IN_FAIL_ON")
+        if [ -n "$IN_SARIF" ]; then args+=(--sarif "$IN_SARIF"); echo "sarif=$IN_SARIF" >> "$GITHUB_OUTPUT"; fi
+        if [ -n "$BASE_SHA" ] && [ "$IN_FULL" != "true" ]; then
+          [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 2
+          git -C "$IN_PATH" cat-file -e "$BASE_SHA^{commit}" 2>/dev/null || git -C "$IN_PATH" fetch --no-tags --depth=200 origin "$BASE_SHA"
+          args+=(--diff "$BASE_SHA")
+        elif [ -n "$IN_SBOM" ]; then
+          args+=(--sbom "$IN_SBOM")
+        fi
+        node "$SENTINEL_BIN" "${args[@]}"
